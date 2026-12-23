@@ -3,3 +3,7 @@
 .satchel-mark{display:block;width:132px;height:auto;margin:0 0 20px}.satchel-project-title{display:flex;align-items:center;gap:10px}.satchel-project-title img{flex:none;width:48px;height:auto}
 
 .featured-grid #tesseragrid-nano{grid-column:1/-1}
+
+/* Responsive, user-controlled TesseraGrid Nano hardware video. */
+#tesseragrid-nano { grid-column: 1 / -1; }
+.nano-demo { display: block; width: 100%; max-width: 720px; height: auto; margin: 1rem 0; border-radius: 8px; background: #111; }
