@@ -1,0 +1,20 @@
+{
+  "name": "honeybadgeruniverse-pages",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Static Honey Badger Universe LLC project directory and support portal.",
+  "scripts": {
+    "check": "node scripts/validate.mjs && node --test scripts/search.test.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.13.0",
+    "globals": "^17.13.0",
+    "parse5": "8.1.1",
+    "prettier": "3.6.2"
+  }
+}

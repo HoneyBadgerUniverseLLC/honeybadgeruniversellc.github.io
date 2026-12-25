@@ -17,3 +17,7 @@ The license and notices in each project govern that project's material. The exis
 ## Community
 
 Join the [Honey Badger Universe Discord](https://discord.gg/Vu2sq8WYbN) for informal project discussion. Please use GitHub for reproducible bug reports and source changes.
+
+## Development checks
+
+Run `npm ci` followed by `npm run lint`, `npm run check` and `npm run format:check` before committing. Run `npm run format` to apply the shared Prettier style. The Validate workflow runs the same checks on pull requests and pushes to main. GitHub Pages still serves the static files directly.

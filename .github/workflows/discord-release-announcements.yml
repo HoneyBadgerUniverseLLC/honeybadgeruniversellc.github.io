@@ -23,4 +23,3 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           HBU_DISCORD_RELEASE_WEBHOOK: ${{ secrets.HBU_DISCORD_RELEASE_WEBHOOK }}
         run: python3 .github/scripts/discord_releases.py
-
