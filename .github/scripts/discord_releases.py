@@ -14,7 +14,8 @@ REPO = ORG + "/honeybadgeruniversellc.github.io"
 BRANCH = "discord-release-state"
 FILE = ".release-announcements.json"
 CUTOFF = "2026-12-25T18:14:00Z"
-CHANNEL = "1586082076552204440"
+CHANNEL = "1586082178905677875"
+GUILD = "1586082076552204440"
 
 
 def gh(path, verb="GET", body=None, paginate=False):
@@ -139,7 +140,7 @@ def main():
     if not re.fullmatch(r"https://discord\.com/api/webhooks/[0-9]+/[A-Za-z0-9_-]+", webhook):
         raise RuntimeError("Invalid or missing webhook secret")
     info = discord_request(webhook)
-    if str(info.get("channel_id")) != CHANNEL:
+    if str(info.get("channel_id")) != CHANNEL or str(info.get("guild_id")) != GUILD:
         raise RuntimeError("Webhook scope mismatch: returned channel_id=" + str(info.get("channel_id")) + "; guild_id=" + str(info.get("guild_id")) + "; expected channel_id=" + CHANNEL)
     print("Discord webhook authenticated; correct channel verified.", flush=True)
     state, sha = read_state()

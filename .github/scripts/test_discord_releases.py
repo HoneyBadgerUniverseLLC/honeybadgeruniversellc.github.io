@@ -1,4 +1,6 @@
 import copy
+import contextlib
+import io
 import unittest
 from discord_releases import CHANNEL, CUTOFF, deliver
 
@@ -20,8 +22,9 @@ class Qualification(unittest.TestCase):
             self.assertEqual(history[-1]["seen"][items[1]["key"]]["status"], "reserved")
             posts.append(msg)
             return {"id": "mock-id", "channel_id": CHANNEL}
-        self.assertEqual(deliver(items, state, save, send), 1)
-        self.assertEqual(deliver(items, state, save, send), 0)
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(deliver(items, state, save, send), 1)
+            self.assertEqual(deliver(items, state, save, send), 0)
         self.assertEqual(len(posts), 1)
         self.assertEqual(posts[0]["allowed_mentions"], {"parse": []})
 
