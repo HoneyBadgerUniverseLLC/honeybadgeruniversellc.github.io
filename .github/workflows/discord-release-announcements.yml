@@ -1,0 +1,26 @@
+name: HBU Discord release announcements
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hbu-discord-announcer
+  cancel-in-progress: false
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Qualify duplicate prevention
+        run: python3 -m unittest discover -s .github/scripts -p 'test_discord_releases.py' -v
+      - name: Check published releases and announce once
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HBU_DISCORD_RELEASE_WEBHOOK: ${{ secrets.HBU_DISCORD_RELEASE_WEBHOOK }}
+        run: python3 .github/scripts/discord_releases.py
+
