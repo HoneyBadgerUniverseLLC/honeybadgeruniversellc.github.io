@@ -1,0 +1,21 @@
+{
+  "cutoff": "2026-12-25T18:14:00Z",
+  "seen": {
+    "James-HoneyBadger/Project_Brassyn@sp7-20261224-licensing-correction": {
+      "status": "existing",
+      "url": "https://github.com/James-HoneyBadger/Project_Brassyn/releases/tag/sp7-20261224-licensing-correction"
+    },
+    "HoneyBadgerUniverseLLC/Satchel_OS@v5.0.0": {
+      "status": "existing",
+      "url": "https://github.com/HoneyBadgerUniverseLLC/Satchel_OS/releases/tag/v5.0.0"
+    },
+    "HoneyBadgerUniverseLLC/Vega_OS@v1.0.0": {
+      "status": "existing",
+      "url": "https://github.com/HoneyBadgerUniverseLLC/Vega_OS/releases/tag/v1.0.0"
+    },
+    "HoneyBadgerUniverseLLC/Time_Warp_Studio@v35.0.0": {
+      "status": "existing",
+      "url": "https://github.com/HoneyBadgerUniverseLLC/Time_Warp_Studio/releases/tag/v35.0.0"
+    }
+  }
+}
