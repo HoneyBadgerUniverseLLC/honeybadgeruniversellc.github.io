@@ -6,6 +6,10 @@ The public project list was generated from active public organization repositori
 
 GitHub Pages publishes from the main branch. Domain registration and mail are managed separately; do not change mail-related DNS records when configuring Pages.
 
-## Licensing
+## Licensing and project stewardship
 
 Original site code is MIT; selected original editorial text is CC BY 4.0. See [NOTICE.md](NOTICE.md).
+
+The LLC directory lists maintained LLC software, original operating systems and development tools, and clearly identified personal projects by James Temple. The personal portfolio includes historical preservation, experimental standalone ports and independently authored Apple editions. A repository's hosting account identifies stewardship, not an automatic assignment of intellectual-property rights.
+
+The license and notices in each project govern that project's material. The existing MIT, GPL, AGPL and Creative Commons grants, legacy grants, component-specific licenses and upstream attribution remain in effect. The site does not impose a portfolio-wide software license. Personal app support pages are hosted here as a convenience; they do not change the app's developer or ownership.
