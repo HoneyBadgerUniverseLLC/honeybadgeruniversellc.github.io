@@ -140,7 +140,7 @@ def main():
         raise RuntimeError("Invalid or missing webhook secret")
     info = discord_request(webhook)
     if str(info.get("channel_id")) != CHANNEL:
-        raise RuntimeError("Webhook is not scoped to the expected announcements channel")
+        raise RuntimeError("Webhook scope mismatch: returned channel_id=" + str(info.get("channel_id")) + "; guild_id=" + str(info.get("guild_id")) + "; expected channel_id=" + CHANNEL)
     print("Discord webhook authenticated; correct channel verified.", flush=True)
     state, sha = read_state()
     if state.get("cutoff") != CUTOFF or not isinstance(state.get("seen"), dict):
