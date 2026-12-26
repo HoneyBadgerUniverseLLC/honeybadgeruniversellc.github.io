@@ -1,5 +1,9 @@
 # Honey Badger Universe LLC website
 
+<!-- hbu-portfolio-badges -->
+[![Validate](https://github.com/HoneyBadgerUniverseLLC/honeybadgeruniversellc.github.io/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/HoneyBadgerUniverseLLC/honeybadgeruniversellc.github.io/actions/workflows/validate.yml) [![License](https://img.shields.io/github/license/HoneyBadgerUniverseLLC/honeybadgeruniversellc.github.io)](https://github.com/HoneyBadgerUniverseLLC/honeybadgeruniversellc.github.io/blob/main/LICENSE)
+<!-- /hbu-portfolio-badges -->
+
 Static project directory and documentation portal. Plain HTML, CSS and a small local search script; no build system or third-party tracking. The organization mark is from its GitHub profile.
 
 The public project list was generated from active public organization repositories. Update the directory when new projects are made public. Individual repositories remain authoritative for licensing and releases.
