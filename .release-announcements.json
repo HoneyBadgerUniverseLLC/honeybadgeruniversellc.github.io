@@ -2,7 +2,8 @@
   "cutoff": "2026-12-25T18:14:00Z",
   "seen": {
     "HoneyBadgerUniverseLLC/Mellivora_OS@v16.0.1": {
-      "status": "reserved",
+      "message_id": "1586667171160002600",
+      "status": "sent",
       "url": "https://github.com/HoneyBadgerUniverseLLC/Mellivora_OS/releases/tag/v16.0.1"
     },
     "HoneyBadgerUniverseLLC/Satchel_OS@v5.0.0": {
